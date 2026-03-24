@@ -26,8 +26,13 @@ Figure 1: Circuit 1.
 
 ## **Part Two- Move it**
 * Build the circuit shown below in Figure 2
-*
+* Download cod from sparkfun to ensure both motors move correctly
+* Modify code from part 1 to end commands via
+serial port to move both motors with at least 3 different speeds (slow, medium, fast).
+* Test the program by making the motors move as if the robot were turning right, turning left,
+and going backward at any spee
 <img width="548" height="349" alt="image" src="https://github.com/user-attachments/assets/7e2218ab-77ed-4b8c-8b16-78b9c0778b5a" />
+
 Figure 2: Circuit 2
 
 
