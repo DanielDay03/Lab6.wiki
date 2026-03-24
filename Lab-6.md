@@ -3,7 +3,7 @@
 * Date: March 9, 2026
 
 # Introduction
-
+In this lab, we will use an ultrasonic sensor for detection and distance measurements. Then we will develop a program that uses the sensor to monitor distance. Using that code we can add in the motors that will be the wheels of the car in future labs. We can use the sensor to control the movement of wheels. 
 
 # Materials
 * Computer running Arduino IDE
@@ -51,6 +51,11 @@ Figure 4: Circuit built for Part 2
 
  
 # Discussion 
+What is the resolution of this sensing system?
+
+Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+
+What is the minimum speed number for the motors to move forward?
 
 
 # Conclusion
