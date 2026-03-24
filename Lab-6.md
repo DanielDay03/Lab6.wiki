@@ -41,11 +41,14 @@ Figure 2: Circuit 2
 <img width="700" height="850" alt="image" src="https://github.com/user-attachments/assets/4ad6718a-37a0-47ca-8aa8-b3d9ecebf86a" />
 
 Figure 3: Circuit built for Part 1
+
 After constructing the circuit, we were able to use a ruler to determine how accurate the distance sensor was. Then we tried moving the sensor by 1 millimeter to see how much change in distance it would read.
 
 <img width="700" height="850" alt="image" src="https://github.com/user-attachments/assets/f65e58b7-19ef-42ea-9af0-163273baf8fb" />
 
 Figure 4: Circuit built for Part 2
+
+
  
 # Discussion 
 
