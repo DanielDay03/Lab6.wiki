@@ -51,12 +51,12 @@ Figure 4: Circuit built for Part 2
 
  
 # Discussion 
-What is the resolution of this sensing system?
+The resolution of the sensing system allowed us to measure differences of plus or minus 5mm.
 
-Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+When we moved the obstacle a small distance of 1mm we might measure differences as high as 3mm. Which tells us that at this instrument is not precise at this small of a distance change.
 
-What is the minimum speed number for the motors to move forward?
-
+We found that when the motors were already turning the minimum speed number was 11. This tells that if there is not already movement then the motor does not produce enough torque to overcome the initial static friction, at that low of a speed number.
 
 # Conclusion
 
+In this lab, we used an ultrasonic sensor to measure distance and connected that sensing system to motor movement. The sensor was able to detect distance changes with a resolution of about ±5 mm, but it was not very precise for very small changes like 1 mm. We also tested the motors and found that they needed a minimum speed value of 11 to keep moving, showing the effect of static friction. Overall, this lab helped demonstrate how sensing and motor control can work together in a robot.
